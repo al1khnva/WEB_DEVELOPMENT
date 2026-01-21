@@ -1,2 +1,2 @@
-# WEB_DEVELOPMENT
-Alikhan Aiganym's repo
+# WEB_DEV
+
